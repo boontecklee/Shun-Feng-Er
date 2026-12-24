@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — 顺风耳 (Shun Feng Er)</title>
+  <style>
+    :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --slate:#1e293b; --muted:#64748b; --accent:#0f766e; --border:#e2e8f0; --code-bg:#f1f5f9; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Noto Sans CJK SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.68; }
+    .topbar { height:4px; background:linear-gradient(90deg,var(--slate),var(--accent)); }
+    main { max-width:820px; margin:32px auto 64px; padding:0 20px; }
+    nav { display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between; margin-bottom:20px; font-size:14px; }
+    nav a { color:var(--accent); text-decoration:none; font-weight:600; }
+    nav a:hover { text-decoration:underline; }
+    nav .brand { color:var(--slate); }
+    article { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:36px 34px; box-shadow:0 1px 3px rgba(15,23,42,0.04); }
+    h1 { margin:0 0 18px; font-size:26px; line-height:1.3; color:var(--slate); }
+    h2 { margin:30px 0 12px; padding-top:18px; border-top:1px solid var(--border); font-size:20px; color:var(--slate); }
+    h3 { margin:20px 0 8px; font-size:16px; color:var(--accent); }
+    p { margin:0 0 12px; color:#334155; }
+    ul, ol { margin:6px 0 14px; padding-left:22px; color:#334155; }
+    li { margin-bottom:6px; }
+    blockquote { margin:14px 0; padding:12px 16px; background:#f0fdfa; border-left:3px solid var(--accent); border-radius:0 8px 8px 0; color:#134e4a; font-size:14px; }
+    code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.9em; background:var(--code-bg); padding:1px 5px; border-radius:5px; color:#0f172a; }
+    hr { border:0; border-top:1px solid var(--border); margin:22px 0; }
+    a { color:var(--accent); word-break:break-word; }
+    footer { margin-top:20px; text-align:center; font-size:13px; color:var(--muted); }
+    @media (max-width:520px) { main { margin:18px auto 40px; } article { padding:24px 18px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="topbar"></div>
+  <main>
+    <nav>
+      <a class="brand" href="./index.html">&larr; 顺风耳 (Shun Feng Er) · btlabs</a>
+      <div><a href="./terms-of-use.html">Terms of Use</a></div>
+    </nav>
+    <article>
+<h1>Privacy Policy — 顺风耳 (Shun Feng Er) &amp; 顺风耳 (Shun Feng Er) Studio</h1>
+<p><strong>Covered Applications:</strong></p>
+<ul>
+<li>Android: <code>com.tianertong.app</code> — 顺风耳 (Shun Feng Er)</li>
+<li>Desktop Studio: <code>com.tianertong.studio</code> — 顺风耳 (Shun Feng Er) Studio (<code>v0.1.0</code>)</li>
+</ul>
+<p><strong>Publisher / Developer:</strong> btlabs<br />
+<strong>Privacy &amp; Support Email:</strong> <a href="mailto:btlabs.studio@gmail.com">btlabs.studio@gmail.com</a><br />
+<strong>Jurisdiction / Governing Law:</strong> Malaysia<br />
+<strong>Effective Date:</strong> 2026-12-24<br />
+<strong>Hosted Privacy Policy URL:</strong> <a href="https://boontecklee.github.io/Shun-Feng-Er/privacy-policy.html" rel="noopener noreferrer">https://boontecklee.github.io/Shun-Feng-Er/privacy-policy.html</a><br />
+<strong>Hosted Terms of Use URL:</strong> <a href="https://boontecklee.github.io/Shun-Feng-Er/terms-of-use.html" rel="noopener noreferrer">https://boontecklee.github.io/Shun-Feng-Er/terms-of-use.html</a></p>
+<hr />
+<h2>1. Overview &amp; Offline-First Commitment</h2>
+<p>顺风耳 (Shun Feng Er) and 顺风耳 (Shun Feng Er) Studio are offline-first meeting recorders, transcribers, summarizers, and action-plan organizers for Android and desktop. The publisher does not operate a central application backend for your recordings, transcripts, summaries, action items, or speaker voiceprints.</p>
+<p><strong>We do not sell personal data, display advertisements, run analytics SDKs, embed tracking pixels, or collect behavioral telemetry.</strong></p>
+<h2>2. Data Stored Locally on Your Device</h2>
+<p>Unless you explicitly enable an optional network feature or share an export, all app data remains in private storage on your device:</p>
+<h3>Android (<code>com.tianertong.app</code>)</h3>
+<ul>
+<li><strong>Audio recordings</strong> (<code>recordings/</code>): Captured only when you tap <strong>Record</strong> or <strong>Voice Task</strong>, or imported by you through Android&#x27;s document picker or share sheet.</li>
+<li><strong>Transcripts, summaries, decisions, action items, and metadata</strong> (<code>database/</code>): Stored in a local Room SQLite database.</li>
+<li><strong>Learned RAG correction memory</strong> (<code>learned_memory.json</code>) and <strong>speaker voiceprints</strong> (<code>voiceprints.json</code>): Created locally from your edits and explicit speaker enrollments to improve offline recognition accuracy.</li>
+<li><strong>Downloaded offline AI models</strong> (<code>ai_models/</code>): Stored locally for offline noise cleaning, VAD, diarization, transcription, and summarization.</li>
+<li><strong>Diagnostic logs</strong> (<code>diagnostics/</code>): Local logs created for troubleshooting and exported only if you tap <strong>Export Debug Log</strong>.</li>
+<li><strong>Preferences, consent flags &amp; optional API keys</strong> (<code>tianertong_secure_config.xml</code>): Optional user-provided BYOK API keys and desktop pairing token are encrypted with Android Keystore AES-256-GCM; app preferences and device-local consent acknowledgements (<code>recording_consent_acknowledged</code>, <code>voiceprint_consent_acknowledged</code>) are stored in private app storage excluded from Android Auto Backup and are not synced via Google Drive.</li>
+</ul>
+<h3>Desktop Studio (<code>com.tianertong.studio</code>)</h3>
+<ul>
+<li><strong>Audio recordings &amp; imported media:</strong> Decoded locally into private Studio app storage on your computer.</li>
+<li><strong>Transcripts, summaries, decisions, action items, metadata, consent records &amp; voiceprints:</strong> Stored in a local SQLite database (<code>sync_cursors</code> keys <code>voiceprints_snapshot_v1</code> for enrolled voiceprints and <code>legal_consents_v1</code> for device-local recording/voiceprint consent and model-license acceptances).</li>
+<li><strong>Learned RAG correction memory:</strong> Stored locally on disk from your edits and glossary terms.</li>
+<li><strong>Downloaded offline AI models, local conversion artifacts &amp; diagnostic logs:</strong> Stored locally on disk; secrets are redacted from diagnostic exports.</li>
+<li><strong>Optional endpoint API keys &amp; Wi-Fi sync pairing credentials:</strong> Stored locally with OS protections where supported and redacted from diagnostic exports.</li>
+</ul>
+<h3>Android Cloud Backup Exclusions</h3>
+<p>Android Auto Backup excludes Keystore-bound configuration (<code>tianertong_secure_config.xml</code>), the local database, <code>ai_models</code>, <code>recordings</code>, <code>diagnostics</code>, <code>learned_memory.json</code>, <code>voiceprints.json</code>, and <code>exports</code> from unencrypted cloud backups.</p>
+<h2>3. Biometric Data &amp; Speaker Voiceprints (Malaysia PDPA 2024)</h2>
+<p>Both Android (<code>com.tianertong.app</code>) and Desktop Studio (<code>com.tianertong.studio</code>) support optional <strong>speaker voiceprint enrollment</strong>, which computes compact numerical speaker embeddings to help recognize returning teammates offline.</p>
+<ul>
+<li><strong>Sensitive Personal Data notice:</strong> Under Malaysia&#x27;s Personal Data Protection (Amendment) Act 2024 (PDPA 2024), biometric identifiers such as speaker voiceprints are <strong>Sensitive Personal Data</strong>. You must obtain explicit consent from an individual before enrolling their voiceprint.</li>
+<li><strong>Opt-in only:</strong> Voiceprints are <strong>never</strong> created silently. Enrolling a new speaker voiceprint requires explicit user action and prior acknowledgement of our one-time biometric voiceprint consent prompt.</li>
+<li><strong>Local storage locations:</strong> Stored in private Android app storage (<code>voiceprints.json</code>, excluded from Android Auto Backup) and in Desktop Studio&#x27;s local SQLite database (<code>sync_cursors</code> key <code>voiceprints_snapshot_v1</code>).</li>
+<li><strong>No publisher servers:</strong> Voiceprints are never transmitted to publisher servers. They leave your device only if you explicitly enable and trigger Android <strong>Google Drive <code>appDataFolder</code> sync</strong> (<code>voiceprints_v1.json</code> in your own Google Drive) or <strong>pinned-TLS LAN Wi-Fi Sync</strong> with your own paired Desktop Studio (<code>/api/v1/sync/voiceprints</code>; <strong>Upcoming</strong> on Android v1.0).</li>
+<li><strong>Deletable anytime:</strong> You can delete individual voiceprints or remove all voiceprints directly inside the app (<strong>Settings</strong> on Android; <strong>Glossary &amp; Voices</strong> on Desktop Studio), or permanently erase them by clearing app storage / uninstalling. Deleting or renaming an existing voiceprint does not require re-consent.</li>
+</ul>
+<h2>4. Permissions &amp; Audio Capture</h2>
+<h3>Android Permissions</h3>
+<ul>
+<li><strong>Microphone (<code>RECORD_AUDIO</code>) &amp; <code>FOREGROUND_SERVICE_MICROPHONE</code>:</strong> Captures audio only when you actively record a meeting or quick voice task, and keeps recording reliable with a persistent notification while the screen is off or you switch apps.</li>
+<li><strong>Camera (<code>CAMERA</code>, optional hardware feature):</strong> Used solely on-device via CameraX and ZXing to scan QR pairing codes for local Wi-Fi Sync with 顺风耳 (Shun Feng Er) Studio desktop. Camera frames are processed in memory and are never stored or uploaded.</li>
+<li><strong>Bluetooth (<code>BLUETOOTH_CONNECT</code>):</strong> Used only when you select or route audio through a Bluetooth microphone/headset for recording.</li>
+<li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Displays active recording controls, background transcription/export/sync progress, and optional daily action-item digest reminders that you enable.</li>
+<li><strong>Background Data Sync (<code>FOREGROUND_SERVICE_DATA_SYNC</code>):</strong> Keeps user-initiated local Wi-Fi sync, transfer archive export/import, and long-running background transcription/summarization jobs reliable with visible progress notifications.</li>
+</ul>
+<h3>Desktop Studio Audio Capture &amp; Call Detection</h3>
+<ul>
+<li><strong>Microphone &amp; system/call audio capture:</strong> Occurs only when you explicitly start <strong>Live Record</strong> (after acknowledging the one-time recording consent prompt) or import an audio file.</li>
+<li><strong>Optional Meeting &amp; Call Detection:</strong> Uses zero-permission OS audio session checks and <strong>never</strong> records automatically.</li>
+</ul>
+<h2>5. Optional Network Features (User-Initiated Only)</h2>
+<p>Network access occurs only when you opt in to specific features:</p>
+<ol>
+<li><strong>Offline AI Model Downloads (Hugging Face / GitHub Releases):</strong> Triggered only when you download or update offline AI models inside the apps. Standard HTTPS request metadata (such as IP address and user agent) is handled by those hosting providers under their respective privacy policies.</li>
+<li><strong>Optional Cloud AI (Bring Your Own Key / BYOK):</strong> If you configure your own API key or endpoint (such as OpenRouter, Fireworks AI, Gemini, OpenAI, Speechmatics, Cohere, or a custom local/remote OpenAI-compatible LLM endpoint such as Ollama or LM Studio), only the audio or text required for the action you initiate is sent directly from your device to the provider you chose. The publisher does not proxy, inspect, or retain those requests.</li>
+<li><strong>Optional Google Drive Sync (<code>drive.appdata</code>, Android):</strong> Only when you sign in with Google and trigger sync does the app read and write app-scoped sync files (including synced recordings, metadata, and <code>voiceprints_v1.json</code>) over HTTPS inside your own Google Drive hidden <code>appDataFolder</code> (<code>https://www.googleapis.com/auth/drive.appdata</code>). The app does not access your other Google Drive files. Device-local consent flags are not synced.</li>
+<li><strong>Local Wi-Fi Sync between Android &amp; Desktop Studio (Upcoming on Android v1.0):</strong> When available and when you pair your phone/tablet with your own Desktop Studio instance by scanning its QR code, data (recordings, transcripts, RAG memory, and optional voiceprints) transfers directly over your local Wi-Fi using pinned self-signed TLS (<code>https://</code>) with leaf certificate SHA-256 verification. No traffic passes through publisher servers.</li>
+<li><strong>Google Play Billing &amp; In-App Review (Android):</strong>
+<ul>
+<li><strong>Optional In-App Purchase (<code>Shun Feng Er Pro</code>):</strong> If you choose to unlock Pro features via the optional one-time non-consumable purchase (<code>shun_feng_er_pro_lifetime</code>), payment processing is handled exclusively by <strong>Google Play Billing</strong> (<code>com.android.billingclient:billing-ktx</code>). The publisher never receives, processes, or stores your payment card, bank, or eWallet details. To support offline Pro access, the app stores only your local entitlement status, a cryptographic hash of the Google Play purchase token, and verification timestamp inside Android Keystore-encrypted storage (<code>tianertong_secure_config.xml</code> is excluded from Android Auto Backup and device transfer, while the three device-local Pro entitlement cache keys — <code>pro_entitlement_cached</code>, <code>pro_purchase_token_hash</code>, <code>pro_verified_at_ms</code> — are excluded from Google Drive preference sync), and reconciles entitlement status with Google Play when online. Refunds follow Google Play&#x27;s refund policy.</li>
+<li><strong>Google Play In-App Review:</strong> On devices with Google Play Services, the app may occasionally request Google Play&#x27;s native In-App Review dialog after eligible milestones (approving minutes or sharing exported notes, subject to cooldown and lifetime limits). Google Play handles that interaction under Google&#x27;s privacy policy. On devices without Play Services (for example, HMS/Huawei), both Play Billing and In-App Review degrade/no-op safely without collecting data.</li>
+</ul></li>
+</ol>
+<h2>6. Exports &amp; User Sharing</h2>
+<p>When you export or share meeting notes (WhatsApp/Text, PDF, Markdown, Mind Map, or ZIP backup) or debug logs, your platform&#x27;s share sheet or file-save dialog sends the file or text directly to the destination you choose. You control what you share and with whom.</p>
+<h2>7. Data Retention &amp; Deletion</h2>
+<p>You remain in full control of your data:</p>
+<ul>
+<li>Delete individual recordings, transcripts, summaries, action items, speaker voiceprints, or downloaded models directly in the apps (including reclaiming storage from retired legacy models when present on disk).</li>
+<li>Remove optional API keys or unpair Google Drive / desktop Wi-Fi sync from Settings at any time.</li>
+<li>Clear app storage or uninstall 顺风耳 (Shun Feng Er) / remove the Desktop Studio data directory to permanently delete all local app data.</li>
+<li>To delete synced Google Drive <code>appDataFolder</code> data, remove the app&#x27;s hidden app data or revoke app access from your Google Account settings.</li>
+</ul>
+<h2>8. Security</h2>
+<ul>
+<li>Optional Android API keys and desktop pairing token are encrypted at rest with Android Keystore AES-256-GCM; Desktop Studio protects stored credentials with OS protections where supported and redacts secrets from diagnostic exports.</li>
+<li>Optional Android <strong>App Lock</strong> supports biometric/device-credential authentication and <code>FLAG_SECURE</code> screen protection.</li>
+<li>Local desktop Wi-Fi sync enforces pinned TLS with certificate fingerprint verification and private/loopback address checks.</li>
+<li>Public cloud endpoints use HTTPS.</li>
+</ul>
+<h2>9. Children&#x27;s Privacy</h2>
+<p>顺风耳 (Shun Feng Er) and 顺风耳 (Shun Feng Er) Studio are not directed to children under 13 (or the minimum age required in your jurisdiction) and do not knowingly collect personal information from children.</p>
+<h2>10. Changes to This Policy</h2>
+<p>If this policy changes materially before or after release, the updated version and effective date will be published at the hosted Privacy Policy URL listed above and summarized in the Apps&#x27; offline privacy notices.</p>
+<h2>11. Contact</h2>
+<p>For privacy questions, data deletion guidance, or support, contact:</p>
+<ul>
+<li><strong>Publisher / Developer:</strong> btlabs</li>
+<li><strong>Privacy &amp; Support Email:</strong> <a href="mailto:btlabs.studio@gmail.com">btlabs.studio@gmail.com</a></li>
+<li><strong>Governing Jurisdiction:</strong> Malaysia</li>
+<li><strong>Hosted Terms of Use URL:</strong> <a href="https://boontecklee.github.io/Shun-Feng-Er/terms-of-use.html" rel="noopener noreferrer">https://boontecklee.github.io/Shun-Feng-Er/terms-of-use.html</a></li>
+</ul>
+    </article>
+    <footer>
+      &copy; 2026 btlabs · <a href="mailto:btlabs.studio@gmail.com">btlabs.studio@gmail.com</a> · Effective Date: 2026-12-24
+    </footer>
+  </main>
+</body>
+</html>
